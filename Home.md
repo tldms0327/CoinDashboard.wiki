@@ -47,4 +47,5 @@
 
 ## 프로젝트 발표 자료
 발표 자료 PDF 링크 : https://drive.google.com/file/d/14YkgRYJirfiCuKU5kBZFuMeOvTPZCVxP/view?usp=sharing
+
 발표 영상 유튜브 링크 : https://www.youtube.com/watch?v=Cy7RHdDHDjM
