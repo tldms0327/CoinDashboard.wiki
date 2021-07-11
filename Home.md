@@ -56,7 +56,7 @@
 
 [Lambda](https://github.com/tldms0327/CoinDashboard/wiki/4.-Spark-on-AWS-EMR-&-S3)
 
-[https://github.com/tldms0327/CoinDashboard/wiki/6.-ElasticSearch-&-Kibana](https://github.com/tldms0327/CoinDashboard/wiki/6.-ElasticSearch-&-Kibana)
+[ElasticSearch & Kibana](https://github.com/tldms0327/CoinDashboard/wiki/6.-ElasticSearch-&-Kibana)
 
 ## 프로젝트 최종 시각화
 <img width="1920" alt="스크린샷 2021-06-26 오후 8 13 53" src="https://user-images.githubusercontent.com/61309514/125186139-8cfd9200-e263-11eb-930c-4cf2a06eda4c.png">
