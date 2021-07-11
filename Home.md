@@ -4,7 +4,7 @@
 
 프로젝트 기간: 6/20 ~ 6/26
 
-## 프로젝트 개요
+## 1. 프로젝트 개요
 바야흐로 대 코인시대! 정보가 난무하는 코인 시장에서 당신의 성투(성공적인 투자)를 위한 코인 정보 대시보드입니다.
 
 저희는 Binance API로부터 코인 가격 데이터를 가져와 실시간 가격 정보 뿐만 아니라 볼린저 밴드, 1시간/1분 변동률, CCI지표, Stochastic지표, RSI지표,단순이동평균을 한눈에 보여주는 대시보드를 제작하였습니다.
@@ -12,7 +12,7 @@
 이 과정에서 AWS 클라우드 컴퓨팅 서비스, Python, ElasticSearch,Spark를 활용하였습니다. 
 
 
-## 프로젝트 기술 스택
+## 2. 프로젝트 기술 스택
 
 - AWS
 	* AWS ECS, AWS Fargate
@@ -39,7 +39,7 @@
 	* WebSocket Market Stream
   
 
-## 프로젝트 아키텍쳐
+## 3. 프로젝트 아키텍쳐
 
 <img width="874" alt="스크린샷 2021-07-10 오후 11 14 09" src="https://user-images.githubusercontent.com/61309514/125166031-a60b3200-e1d4-11eb-82e5-bda2c7931c84.png">
 
@@ -65,14 +65,14 @@
 
 [ElasticSearch & Kibana](https://github.com/tldms0327/CoinDashboard/wiki/6.-ElasticSearch-&-Kibana)
 
-## 프로젝트 최종 시각화
+## 4. 프로젝트 최종 시각화
 <img width="1920" alt="스크린샷 2021-06-26 오후 8 13 53" src="https://user-images.githubusercontent.com/61309514/125186139-8cfd9200-e263-11eb-930c-4cf2a06eda4c.png">
 
 ![키바나 대시보드 사진](https://user-images.githubusercontent.com/61309514/125187559-211f2780-e26b-11eb-8b59-ace924d934df.png)
 
 ![그림2](https://user-images.githubusercontent.com/61309514/125187639-8d9a2680-e26b-11eb-8d10-c6828650a12d.png)
 
-## 프로젝트 발표 자료
+## 5. 프로젝트 발표 자료
 발표 자료 PDF 링크 : https://drive.google.com/file/d/14YkgRYJirfiCuKU5kBZFuMeOvTPZCVxP/view?usp=sharing
 
 발표 영상 유튜브 링크 : https://www.youtube.com/watch?v=Cy7RHdDHDjM
