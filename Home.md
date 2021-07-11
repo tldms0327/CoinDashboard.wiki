@@ -61,7 +61,7 @@
 
 [Spark on AWS EMR & S3](https://github.com/tldms0327/CoinDashboard/wiki/4.-Spark-on-AWS-EMR-&-S3)
 
-[Lambda](https://github.com/tldms0327/CoinDashboard/wiki/4.-Spark-on-AWS-EMR-&-S3)
+[Lambda](https://github.com/tldms0327/CoinDashboard/wiki/5.-Lambda)
 
 [ElasticSearch & Kibana](https://github.com/tldms0327/CoinDashboard/wiki/6.-ElasticSearch-&-Kibana)
 
