@@ -7,13 +7,33 @@
 ## 프로젝트 개요
 
 
+
 ## 프로젝트 기술 스택
 
-- AWS Kinesis
-- Elastic Search
-
-
-
+- AWS
+	* AWS ECS, AWS Fargate
+	* AWS kinesis Data Stream,Firehose
+	* AWS Glue
+	* AWS EMR
+	* AWS S3
+	* AWS Lambda
+	* AWS ElasticSearch
+- Python
+	* Python 3.8
+	* PySpark
+- ElasticSearch
+	* ElasticSeach
+	* Kibana
+- Spark
+	* Spark SQL
+	* Spark Streaming
+	* Spark UI
+	* Zepplin
+	* JupyterHub
+- Slack
+- Binance API
+	* WebSocket Market Stream
+  
 
 ## 프로젝트 아키텍쳐
 
