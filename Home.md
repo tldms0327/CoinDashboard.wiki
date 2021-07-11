@@ -40,5 +40,10 @@
 <img width="874" alt="스크린샷 2021-07-10 오후 11 14 09" src="https://user-images.githubusercontent.com/61309514/125166031-a60b3200-e1d4-11eb-82e5-bda2c7931c84.png">
 
 
+## 프로젝트 최종 시각화
+<img width="1920" alt="스크린샷 2021-06-26 오후 8 13 53" src="https://user-images.githubusercontent.com/61309514/125186139-8cfd9200-e263-11eb-930c-4cf2a06eda4c.png">
+
+
+
 ## 프로젝트 발표 자료
 https://drive.google.com/file/d/14YkgRYJirfiCuKU5kBZFuMeOvTPZCVxP/view?usp=sharing
