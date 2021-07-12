@@ -27,6 +27,6 @@
 
 ## 6. RSI
 - 공식: 링크 참조
-(https://www.notion.so/ff4407fb66f347b8a87ade1fb0a247b7#b34246a1a6ae47948bb74fe6ebdb9eb6)
+(https://primestory.tistory.com/8)
 - 0.3 이하 -> 과매도 구간 (매수 시점)
 - 0.7 이상 -> 과매수 구간 (매도 시점)
